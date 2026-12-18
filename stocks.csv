@@ -10283,6 +10283,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,224.53,225.47,221.4,223.14,3451658.173574,ADBE,stock,Information Technology
 2026-12-10,197.71,206.66,197.42,204.015,15635357.167174,ADBE,stock,Information Technology
 2026-12-14,209.22,213.07,204.1,204.93,5186020.587786,ADBE,stock,Information Technology
+2026-12-17,201.45,203.29,198.6105,202.45,4829693.851764,ADBE,stock,Information Technology
 2020-08-19,118.5,119.47,117.5107,118.15,4722421.0,ADI,stock,Information Technology
 2020-08-20,117.72,118.5,116.64,117.45,2866941.0,ADI,stock,Information Technology
 2020-08-21,117.07,117.23,115.74,116.02,3055989.0,ADI,stock,Information Technology
@@ -59784,6 +59785,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-19,169.3,170.85,166.5,167.61,1291790.184551,CDW,stock,Information Technology
 2026-12-01,170.41,174.62,168.7201,172.85,1427831.697644,CDW,stock,Information Technology
 2026-12-10,182.93,182.93,171.095,171.6,1352944.915006,CDW,stock,Information Technology
+2026-12-17,175.68,180.77,175.14,180.3,1586551.130776,CDW,stock,Information Technology
 2020-08-19,96.61,97.15,95.78,96.29,1018223.0,CHD,stock,Consumer Staples
 2020-08-20,96.14,96.715,95.55,96.54,825691.0,CHD,stock,Consumer Staples
 2020-08-21,96.89,96.99,95.95,96.5,1369191.0,CHD,stock,Consumer Staples
@@ -61270,6 +61272,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,111.0,111.48,109.73,110.93,2131462.315043,CHD,stock,Consumer Staples
 2026-12-02,111.03,112.89,111.03,112.87,2298424.017867,CHD,stock,Consumer Staples
 2026-12-10,110.91,111.73,110.34,111.66,3467955.277969,CHD,stock,Consumer Staples
+2026-12-17,108.96,109.9042,108.5963,109.64,1718490.95122,CHD,stock,Consumer Staples
 2020-08-19,612.46,616.07,607.8,611.66,961614.0,CHTR,stock,Communication Services
 2020-08-20,607.94,614.37,607.94,612.54,630484.0,CHTR,stock,Communication Services
 2020-08-21,610.98,614.8,606.61,613.96,677908.0,CHTR,stock,Communication Services
@@ -62751,6 +62754,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,149.55,151.64,146.48,146.86,2455670.231931,CHTR,stock,Communication Services
 2026-12-02,149.29,153.72,146.4,152.3,2968375.844837,CHTR,stock,Communication Services
 2026-12-10,181.0,183.41,174.21,174.56,2382332.376693,CHTR,stock,Communication Services
+2026-12-17,171.76,175.8995,167.57,173.14,2564396.749474,CHTR,stock,Communication Services
 2020-08-19,77.86,78.195,77.68,77.95,2518366.0,CL,stock,Consumer Staples
 2020-08-20,77.83,78.31,77.55,78.25,2041557.0,CL,stock,Consumer Staples
 2020-08-21,78.36,78.84,77.88,78.69,3558758.0,CL,stock,Consumer Staples
@@ -64232,6 +64236,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-30,99.85,100.23,98.255,98.7,6423538.967393,CL,stock,Consumer Staples
 2026-12-01,98.225,98.52,96.65,97.12,4539583.856459,CL,stock,Consumer Staples
 2026-12-02,97.36,98.86,97.12,98.58,4534992.271575,CL,stock,Consumer Staples
+2026-12-17,93.66,94.31,92.925,94.25,4395383.163077,CL,stock,Consumer Staples
 2020-08-19,228.68,229.63,226.24,227.94,748497.0,CLX,stock,Consumer Staples
 2020-08-20,228.16,229.225,226.69,228.3,1156794.0,CLX,stock,Consumer Staples
 2020-08-21,228.59,228.59,225.55,226.33,1025137.0,CLX,stock,Consumer Staples
@@ -65712,6 +65717,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-30,111.58,112.03,110.46,111.65,2558831.329091,CLX,stock,Consumer Staples
 2026-12-02,109.37,110.4899,108.68,110.16,1708039.64087,CLX,stock,Consumer Staples
 2026-12-14,115.15,115.19,111.15,111.18,2066467.266539,CLX,stock,Consumer Staples
+2026-12-17,107.69,109.97,107.31,108.75,1905981.252223,CLX,stock,Consumer Staples
 2020-08-19,43.66,43.759,43.16,43.32,9857898.0,CMCSA,stock,Communication Services
 2020-08-20,43.23,43.435,42.9,43.27,11318747.0,CMCSA,stock,Communication Services
 2020-08-21,43.04,43.23,42.72,43.07,12931399.0,CMCSA,stock,Communication Services
@@ -84610,6 +84616,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-04,188.835,199.09,188.1625,198.59,7879871.700612,DASH,stock,Consumer Discretionary
 2026-12-01,166.75,170.425,163.25,169.16,4086496.224504,DASH,stock,Consumer Discretionary
 2026-12-10,168.57,171.73,164.22,166.38,4225963.263473,DASH,stock,Consumer Discretionary
+2026-12-17,166.35,170.5,165.15,169.94,4926550.089948,DASH,stock,Consumer Discretionary
 2020-08-19,83.05,83.56,81.43,82.47,2405904.0,DDOG,stock,Information Technology
 2020-08-20,82.26,86.6,82.0,85.78,3341541.0,DDOG,stock,Information Technology
 2020-08-21,85.52,86.7,84.66,86.12,2487232.0,DDOG,stock,Information Technology
@@ -86088,6 +86095,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,170.65,186.04,170.65,184.87,7247227.995372,DDOG,stock,Information Technology
 2026-12-02,182.8,188.87,177.09,188.0,7307399.081831,DDOG,stock,Information Technology
 2026-12-10,183.95,188.635,174.12,174.41,4953793.539744,DDOG,stock,Information Technology
+2026-12-17,192.57,202.47,188.525,201.23,5453591.005463,DDOG,stock,Information Technology
 2020-08-19,35.18,35.3233,34.5575,34.6167,1504194.0,DECK,stock,Consumer Discretionary
 2020-08-20,34.2883,35.2,33.98,34.6267,1359234.0,DECK,stock,Consumer Discretionary
 2020-08-21,34.6767,35.005,34.2833,34.8983,953568.0,DECK,stock,Consumer Discretionary
@@ -87568,6 +87576,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,83.2,84.37,81.62,81.66,4021664.81914,DECK,stock,Consumer Discretionary
 2026-12-02,82.21,83.6,81.42,81.45,2928687.352683,DECK,stock,Consumer Discretionary
 2026-12-10,75.63,75.95,74.125,74.63,4185224.01201,DECK,stock,Consumer Discretionary
+2026-12-17,74.19,74.87,73.8,74.42,4023223.906856,DECK,stock,Consumer Discretionary
 2020-08-19,30.5727,30.7552,30.2686,30.3345,3588608.807,DELL,stock,Information Technology
 2020-08-20,30.2889,30.3903,30.0634,30.2382,1922631.283,DELL,stock,Information Technology
 2020-08-21,30.0811,30.7552,30.0608,30.6437,4395173.18,DELL,stock,Information Technology
@@ -134437,6 +134446,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-03,159.025,170.31,157.76,164.58,10565858.973312,FTNT,stock,Information Technology
 2026-12-14,173.08,177.73,168.34,168.37,5243371.57652,FTNT,stock,Information Technology
 2026-12-16,176.0,177.3818,169.7637,174.13,6338522.988258,FTNT,stock,Information Technology
+2026-12-17,177.195,180.11,173.27,179.48,4509035.143621,FTNT,stock,Information Technology
 2023-06-13,0.8565,0.8584,0.8421,0.8466,697962.1,FTNUSD,crypto,Crypto
 2023-06-14,0.8466,0.8502,0.842,0.8491,911255.57,FTNUSD,crypto,Crypto
 2023-06-15,0.8491,0.8611,0.8409,0.8546,944933.84,FTNUSD,crypto,Crypto
@@ -136863,6 +136873,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-05,119.71,123.29,119.0,120.12,2033565.476203,GDDY,stock,Information Technology
 2026-11-17,110.37,110.945,106.52,106.71,1600237.010524,GDDY,stock,Information Technology
 2026-12-14,104.92,105.27,101.585,102.16,3125231.334392,GDDY,stock,Information Technology
+2026-12-17,100.99,101.03,98.32,98.83,2277133.10784,GDDY,stock,Information Technology
 2020-08-19,0.71,0.717899,0.6753,0.7017,595559.0,GEN,stock,Information Technology
 2020-08-20,0.71,0.71,0.69,0.7047,606419.0,GEN,stock,Information Technology
 2020-08-21,0.7052,0.7052,0.68,0.7038,754085.0,GEN,stock,Information Technology
@@ -195297,6 +195308,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-02,66.36,68.72,66.1519,68.36,8385147.901422,KR,stock,Consumer Staples
 2026-11-11,67.54,69.53,67.54,69.49,3530229.72707,KR,stock,Consumer Staples
 2026-12-16,65.33,67.4,65.3,67.35,7955710.085209,KR,stock,Consumer Staples
+2026-12-17,66.7,67.7,66.43,67.38,7696089.043131,KR,stock,Consumer Staples
 2025-06-17,0.3011,0.3027,0.301,0.3012,1995141.59,KULAUSD,crypto,Crypto
 2025-06-18,0.3012,0.3381,0.2949,0.2971,3376154.48,KULAUSD,crypto,Crypto
 2025-06-19,0.2971,0.3263,0.288,0.3019,3479196.12,KULAUSD,crypto,Crypto
@@ -198300,6 +198312,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,81.06,82.52,80.12,80.26,3795796.502803,LEN,stock,Consumer Discretionary
 2026-12-02,80.71,81.05,79.01,79.51,3896088.309545,LEN,stock,Consumer Discretionary
 2026-12-16,70.3,70.69,68.74,69.93,9739200.708108,LEN,stock,Consumer Discretionary
+2026-12-17,64.655,68.755,64.21,66.09,16981305.759317,LEN,stock,Consumer Discretionary
 2020-01-01,0.8188,0.8244,0.8179,0.8244,86014.66,LEOUSD,crypto,Crypto
 2020-01-02,0.8244,0.8337,0.82,0.8315,76311.47,LEOUSD,crypto,Crypto
 2020-01-03,0.8315,0.8564,0.8256,0.8554,158098.01,LEOUSD,crypto,Crypto
@@ -204621,6 +204634,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,19.77,19.81,19.33,19.41,3333655.144742,LKQ,stock,Consumer Discretionary
 2026-12-10,18.87,18.91,18.405,18.57,3660086.800176,LKQ,stock,Consumer Discretionary
 2026-12-16,17.82,17.98,17.6,17.67,3963371.544453,LKQ,stock,Consumer Discretionary
+2026-12-17,17.51,17.87,17.4,17.87,3903584.379932,LKQ,stock,Consumer Discretionary
 2020-08-19,161.0,162.89,156.26,158.28,9842688.0,LOW,stock,Consumer Discretionary
 2020-08-20,156.58,159.1627,156.5,158.58,4354550.0,LOW,stock,Consumer Discretionary
 2020-08-21,159.09,162.08,158.465,161.72,4745742.0,LOW,stock,Consumer Discretionary
@@ -206094,6 +206108,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-12,233.7,235.0,227.39,227.46,3819656.641305,LOW,stock,Consumer Discretionary
 2026-12-01,235.31,238.545,234.75,236.7,2552289.898071,LOW,stock,Consumer Discretionary
 2026-12-10,231.68,233.205,227.47,228.39,2866419.683844,LOW,stock,Consumer Discretionary
+2026-12-17,212.99,215.71,212.49,215.64,2462168.549139,LOW,stock,Consumer Discretionary
 2020-08-19,37.403,37.619,36.826,37.219,10748290.0,LRCX,stock,Information Technology
 2020-08-20,36.01,36.34,35.527,35.85,22140030.0,LRCX,stock,Information Technology
 2020-08-21,35.592,35.671,35.033,35.344,25555410.0,LRCX,stock,Information Technology
@@ -226166,6 +226181,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-03,610.76,624.84,610.1,621.03,13731254.96282,META,stock,Communication Services
 2026-12-02,651.24,655.75,637.707,646.3,12072260.496896,META,stock,Communication Services
 2026-12-16,668.9,681.31,661.551,677.91,13283341.610118,META,stock,Communication Services
+2026-12-17,692.03,712.45,687.5,703.8,17005484.740557,META,stock,Communication Services
 2020-08-19,20.89,21.21,20.75,20.9,8992027.0,MGM,stock,Consumer Discretionary
 2020-08-20,20.59,21.0799,20.4,20.83,9012257.0,MGM,stock,Consumer Discretionary
 2020-08-21,20.98,21.7,20.9501,21.16,11882672.0,MGM,stock,Consumer Discretionary
@@ -227618,6 +227634,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-02,30.23,31.06,29.945,30.56,7844338.949937,MGM,stock,Consumer Discretionary
 2026-12-02,34.22,34.34,33.39,33.42,3137647.272305,MGM,stock,Consumer Discretionary
 2026-12-16,32.38,33.3,32.2,32.56,4495387.931784,MGM,stock,Consumer Discretionary
+2026-12-17,32.4,34.45,32.34,34.1,5605343.716231,MGM,stock,Consumer Discretionary
 2020-08-19,91.45,91.46,89.53,90.17,583725.0,MHK,stock,Consumer Discretionary
 2020-08-20,88.86,91.36,88.15,89.85,535627.0,MHK,stock,Consumer Discretionary
 2020-08-21,90.04,91.3,89.64,90.32,576376.0,MHK,stock,Consumer Discretionary
@@ -229078,6 +229095,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,147.6,151.0,147.56,147.75,859018.713806,MHK,stock,Consumer Discretionary
 2026-12-02,148.36,150.15,147.06,147.46,590755.615888,MHK,stock,Consumer Discretionary
 2026-12-16,131.17,135.665,130.54,132.72,1442737.531419,MHK,stock,Consumer Discretionary
+2026-12-17,130.55,133.11,129.38,133.01,1414697.366035,MHK,stock,Consumer Discretionary
 2020-08-19,101.7,101.7,100.62,101.26,626732.0,MKC,stock,Consumer Staples
 2020-08-20,100.395,102.07,100.235,101.445,752950.0,MKC,stock,Consumer Staples
 2020-08-21,101.57,101.99,101.25,101.575,760994.0,MKC,stock,Consumer Staples
@@ -230541,6 +230559,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,47.88,48.89,47.88,48.68,4615333.73174,MKC,stock,Consumer Staples
 2026-12-10,48.02,48.155,47.2,48.12,3843457.276912,MKC,stock,Consumer Staples
 2026-12-16,47.55,47.99,46.66,46.91,5190872.749163,MKC,stock,Consumer Staples
+2026-12-17,46.16,47.36,46.05,47.0,3383613.740561,MKC,stock,Consumer Staples
 2020-08-19,41.39,41.79,41.175,41.335,2463312.0,MNST,stock,Consumer Staples
 2020-08-20,41.095,41.59,40.955,41.505,2238690.0,MNST,stock,Consumer Staples
 2020-08-21,41.38,41.5125,40.91,41.365,2961832.0,MNST,stock,Consumer Staples
@@ -232007,6 +232026,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-04,48.19,49.145,47.64,48.75,11459025.977374,MNST,stock,Consumer Staples
 2026-12-01,42.225,42.555,42.0728,42.46,10306866.565776,MNST,stock,Consumer Staples
 2026-12-10,43.69,43.8,42.6401,42.82,11659873.301852,MNST,stock,Consumer Staples
+2026-12-17,43.565,44.44,43.495,43.81,12775822.539111,MNST,stock,Consumer Staples
 2020-08-19,43.37,44.15,43.17,43.65,6519482.0,MO,stock,Consumer Staples
 2020-08-20,43.38,43.81,43.16,43.5,6234235.0,MO,stock,Consumer Staples
 2020-08-21,43.59,43.65,43.14,43.46,4720514.0,MO,stock,Consumer Staples
@@ -249369,6 +249389,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-10-28,151.6,155.15,148.22,150.13,28786305.030816,NOW,stock,Information Technology
 2026-11-12,101.42,102.5,99.63,100.66,10891762.80937,NOW,stock,Information Technology
 2026-12-14,76.43,78.37,75.5198,77.99,22871260.157613,NOW,stock,Information Technology
+2026-12-17,77.0,79.2,76.61,79.14,18528902.983353,NOW,stock,Information Technology
 2020-08-19,41.2,42.25,40.91,41.49,2231485.0,NTAP,stock,Information Technology
 2020-08-20,41.49,41.5,40.8087,41.42,2017874.0,NTAP,stock,Information Technology
 2020-08-21,41.36,41.75,40.84,41.25,11407030.0,NTAP,stock,Information Technology
@@ -250812,6 +250833,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-10-27,224.64,231.56,223.7,227.58,1232772.327868,NTAP,stock,Information Technology
 2026-10-28,229.47,230.0,222.92,223.66,1344098.318029,NTAP,stock,Information Technology
 2026-11-12,178.93,188.01,176.1,186.08,1430718.378682,NTAP,stock,Information Technology
+2026-12-17,182.32,192.76,182.035,190.74,2739326.998092,NTAP,stock,Information Technology
 2020-08-19,12.2965,12.315,12.098,12.1385,622622320.0,NVDA,stock,Information Technology
 2020-08-20,11.975,12.375,11.8788,12.141,913386240.0,NVDA,stock,Information Technology
 2020-08-21,12.2018,12.8087,12.1952,12.6835,999685520.0,NVDA,stock,Information Technology
@@ -252259,6 +252281,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-10-28,219.915,219.99,214.47,215.38,93030154.273846,NVDA,stock,Information Technology
 2026-11-12,151.005,167.14,148.8,166.19,747707648.398177,NVDA,stock,Information Technology
 2026-12-01,157.035,159.98,155.5701,156.67,233019827.814276,NVDA,stock,Information Technology
+2026-12-17,130.405,138.46,130.35,137.77,391140005.187956,NVDA,stock,Information Technology
 2020-08-19,4167.7,4197.0,4104.5519,4151.03,18492.0,NVR,stock,Consumer Discretionary
 2020-08-20,4147.88,4196.99,4115.0,4155.62,13241.0,NVR,stock,Consumer Discretionary
 2020-08-21,4137.78,4247.97,4117.0,4223.76,21311.0,NVR,stock,Consumer Discretionary
@@ -253714,6 +253737,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-10-28,5793.15,5873.34,5734.01,5792.63,38725.463411,NVR,stock,Consumer Discretionary
 2026-12-01,5829.07,5919.285,5731.86,5740.34,45294.383663,NVR,stock,Consumer Discretionary
 2026-12-10,5498.0,5499.35,5280.01,5353.89,39417.015273,NVR,stock,Consumer Discretionary
+2026-12-17,4850.27,5033.44,4810.01,5015.57,52961.272524,NVR,stock,Consumer Discretionary
 2020-08-19,15.34,15.5,15.23,15.25,294552.0,NWS,stock,Communication Services
 2020-08-20,15.14,15.32,15.041,15.19,521871.0,NWS,stock,Communication Services
 2020-08-21,15.19,15.19,14.56,14.63,744052.0,NWS,stock,Communication Services
@@ -255174,6 +255198,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-19,29.215,29.215,28.06,28.09,953978.801048,NWS,stock,Communication Services
 2026-12-01,28.49,28.755,28.375,28.53,1149447.789643,NWS,stock,Communication Services
 2026-12-10,30.01,30.245,29.4208,29.58,837412.400287,NWS,stock,Communication Services
+2026-12-17,28.89,29.32,28.745,29.1,840508.105587,NWS,stock,Communication Services
 2020-08-19,15.22,15.41,15.2,15.22,1805684.0,NWSA,stock,Communication Services
 2020-08-20,15.04,15.28,15.01,15.14,1923727.0,NWSA,stock,Communication Services
 2020-08-21,15.17,15.17,14.57,14.61,2293115.0,NWSA,stock,Communication Services
@@ -277137,6 +277162,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-12,130.45,131.67,126.78,126.9,1594230.807016,PHM,stock,Consumer Discretionary
 2026-11-19,124.21,124.35,121.66,122.52,1703450.155908,PHM,stock,Consumer Discretionary
 2026-12-14,125.16,125.595,119.86,119.87,1715058.916084,PHM,stock,Consumer Discretionary
+2026-12-17,111.6,115.62,110.55,115.14,2343617.811862,PHM,stock,Consumer Discretionary
 2025-03-18,1.124,1.19,1.079,1.143,95249860.18,PIUSD,crypto,Crypto
 2025-03-19,1.143,1.218,1.122,1.17,178140196.7,PIUSD,crypto,Crypto
 2025-03-20,1.17,1.196,1.044,1.055,139782445.7,PIUSD,crypto,Crypto
@@ -278980,6 +279006,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-10,168.21,170.0,164.0,168.82,19588003.235606,PLTR,stock,Information Technology
 2026-11-12,170.2,173.0522,168.25,171.58,12458615.688883,PLTR,stock,Information Technology
 2026-11-19,160.635,167.13,153.2,153.68,21382643.630676,PLTR,stock,Information Technology
+2026-12-17,186.74,195.95,186.74,194.8,20328021.606911,PLTR,stock,Information Technology
 2020-08-19,79.33,79.77,78.59,78.7,4530662.0,PM,stock,Consumer Staples
 2020-08-20,78.36,78.78,78.01,78.22,2722037.0,PM,stock,Consumer Staples
 2020-08-21,78.31,78.59,77.39,78.06,3071239.0,PM,stock,Consumer Staples
@@ -280436,6 +280463,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-12,197.49,200.17,196.65,196.66,3341156.475551,PM,stock,Consumer Staples
 2026-11-19,190.26,191.54,184.34,186.43,9818612.620702,PM,stock,Consumer Staples
 2026-12-01,183.31,183.99,179.32,179.74,8825336.023788,PM,stock,Consumer Staples
+2026-12-17,176.42,179.525,176.16,178.92,8686519.069595,PM,stock,Consumer Staples
 2020-07-22,0.02645,0.02663,0.02528,0.02559,3945328.11,POLUSD,crypto,Crypto
 2020-07-23,0.02559,0.02628,0.02315,0.0247,6398785.1,POLUSD,crypto,Crypto
 2020-07-24,0.0247,0.0257,0.0243,0.02544,6132007.0,POLUSD,crypto,Crypto
@@ -283998,6 +284026,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-19,211.01,213.14,208.29,209.7,600180.583614,POOL,stock,Consumer Discretionary
 2026-12-01,216.66,218.09,213.93,214.1,538209.62387,POOL,stock,Consumer Discretionary
 2026-12-10,215.57,216.01,210.01,215.0,1774947.994734,POOL,stock,Consumer Discretionary
+2026-12-17,199.61,201.73,197.12,199.25,594017.687375,POOL,stock,Consumer Discretionary
 2025-08-07,11.64,12.79,10.57,11.74,43107823.0,PSKY,stock,Communication Services
 2025-08-08,11.42,11.86,10.38,10.51,39967393.0,PSKY,stock,Communication Services
 2025-08-11,10.615,10.655,9.95,10.12,51349476.0,PSKY,stock,Communication Services
@@ -310803,6 +310832,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-10-28,477.3,487.36,467.2402,481.89,2250422.20368,SNPS,stock,Information Technology
 2026-11-12,455.26,469.07,452.63,462.69,1608284.223595,SNPS,stock,Information Technology
 2026-12-14,430.08,461.35,429.17,453.55,3038563.882496,SNPS,stock,Information Technology
+2026-12-17,465.0,475.02,462.4,474.32,2057462.025212,SNPS,stock,Information Technology
 2020-04-10,0.8681,1.338,0.5501,0.9483,69159662.0,SOLUSD,crypto,Crypto
 2020-04-11,0.9483,1.056,0.768,0.7893,29221929.0,SOLUSD,crypto,Crypto
 2020-04-12,0.7893,0.9368,0.7633,0.8801,21984081.0,SOLUSD,crypto,Crypto
@@ -315807,6 +315837,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,546.24,568.8888,533.14,551.72,7636293.798642,STX,stock,Information Technology
 2026-11-12,527.52,558.17,516.7774,545.14,3589880.507668,STX,stock,Information Technology
 2026-12-14,506.84,544.5,506.08,525.71,3869235.741635,STX,stock,Information Technology
+2026-12-17,605.5,634.8179,604.37,630.78,5575031.409254,STX,stock,Information Technology
 2020-08-19,178.19,180.4,177.785,180.0,978917.0,STZ,stock,Consumer Staples
 2020-08-20,178.3,179.63,177.755,178.34,882062.0,STZ,stock,Consumer Staples
 2020-08-21,179.0,179.56,177.1442,179.29,944132.0,STZ,stock,Consumer Staples
@@ -317268,6 +317299,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,143.63,144.94,142.75,144.12,1556912.755917,STZ,stock,Consumer Staples
 2026-11-12,144.65,145.88,143.62,144.6,1789362.136724,STZ,stock,Consumer Staples
 2026-12-01,139.44,144.05,138.25,143.6,2160958.668046,STZ,stock,Consumer Staples
+2026-12-17,135.99,137.64,135.26,135.74,2564256.114239,STZ,stock,Consumer Staples
 2023-05-11,1.119,1.124,1.041,1.078,157937.79,SUIUSD,crypto,Crypto
 2023-05-12,1.078,1.118,1.015,1.118,293750.74,SUIUSD,crypto,Crypto
 2023-05-13,1.118,1.136,1.089,1.099,90282.53,SUIUSD,crypto,Crypto
@@ -319827,6 +319859,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,85.0,88.045,83.155,87.64,3132583.592716,SWKS,stock,Information Technology
 2026-12-01,85.98,87.3,84.2,84.35,4558287.327471,SWKS,stock,Information Technology
 2026-12-10,76.63,77.81,75.21,75.41,2242294.082056,SWKS,stock,Information Technology
+2026-12-17,80.16,81.21,78.36,78.69,2972674.604121,SWKS,stock,Information Technology
 2020-08-19,59.26,59.37,57.88,58.08,2349829.0,SYY,stock,Consumer Staples
 2020-08-20,57.6,58.38,56.96,57.93,2189056.0,SYY,stock,Consumer Staples
 2020-08-21,57.94,57.96,57.21,57.46,2697715.0,SYY,stock,Consumer Staples
@@ -321297,6 +321330,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-12-01,81.34,81.73,80.45,80.69,2269893.644736,SYY,stock,Consumer Staples
 2026-12-03,81.28,82.47,81.25,82.16,2245405.527097,SYY,stock,Consumer Staples
 2026-12-10,79.73,80.01,78.625,79.15,3201976.290107,SYY,stock,Consumer Staples
+2026-12-17,84.0,84.0,75.36,75.84,4505949.332258,SYY,stock,Consumer Staples
 2020-08-19,29.81,29.89,29.68,29.73,25217740.0,T,stock,Communication Services
 2020-08-20,29.55,29.875,29.5,29.67,23566415.0,T,stock,Communication Services
 2020-08-21,29.73,29.79,29.53,29.69,26364652.0,T,stock,Communication Services
@@ -338541,6 +338575,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-12,134.99,135.43,132.06,132.63,1777318.599407,TPR,stock,Consumer Discretionary
 2026-11-19,127.2,128.95,123.12,123.68,2567427.881465,TPR,stock,Consumer Discretionary
 2026-12-14,123.58,123.98,120.15,121.22,2180273.522564,TPR,stock,Consumer Discretionary
+2026-12-17,119.08,119.645,117.68,118.81,1580789.736829,TPR,stock,Consumer Discretionary
 2020-08-19,51.65,51.66,50.6,50.66,1175408.0,TRMB,stock,Information Technology
 2020-08-20,50.11,50.81,50.0011,50.64,681921.0,TRMB,stock,Information Technology
 2020-08-21,50.34,51.04,50.27,50.7,1087767.0,TRMB,stock,Information Technology
@@ -339995,6 +340030,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,54.83,57.05,54.83,56.48,2874329.230148,TRMB,stock,Information Technology
 2026-11-12,56.42,56.84,55.531556,55.83,2401838.846931,TRMB,stock,Information Technology
 2026-12-14,53.52,54.0599,52.8788,53.3,2494351.89089,TRMB,stock,Information Technology
+2026-12-17,55.83,57.13,55.36,56.385,5740037.393112,TRMB,stock,Information Technology
 2025-01-20,53.17,56.14,34.7,36.47,85292017.72,TRUMPUSD,crypto,Crypto
 2025-01-21,36.47,48.34,30.4,43.75,129203779.5,TRUMPUSD,crypto,Crypto
 2025-01-22,43.75,44.53,36.08,36.84,45657842.2,TRUMPUSD,crypto,Crypto
@@ -344492,6 +344528,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,36.92,37.13,36.17,36.74,6771964.365694,TSCO,stock,Consumer Discretionary
 2026-11-12,37.07,37.32,36.59,36.63,5633683.101424,TSCO,stock,Consumer Discretionary
 2026-12-01,38.527,38.87,38.04,38.61,12392766.313324,TSCO,stock,Consumer Discretionary
+2026-12-17,34.63,35.79,34.0702,35.7,8486455.843661,TSCO,stock,Consumer Discretionary
 2020-08-19,124.3333,127.4,122.7473,125.2353,183079965.0,TSLA,stock,Consumer Discretionary
 2020-08-20,124.0453,134.7993,123.804,133.4553,309176940.0,TSLA,stock,Consumer Discretionary
 2020-08-21,136.3173,139.6993,135.0033,136.6653,321893385.0,TSLA,stock,Consumer Discretionary
@@ -345951,6 +345988,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-10-29,405.625,406.98,400.5,403.3,22858268.433261,TSLA,stock,Consumer Discretionary
 2026-11-11,386.58,395.43,386.354,390.84,27872702.843526,TSLA,stock,Consumer Discretionary
 2026-12-01,417.745,425.66,413.13,424.46,35038924.23678,TSLA,stock,Consumer Discretionary
+2026-12-17,373.045,381.13,371.08,376.03,26672902.447029,TSLA,stock,Consumer Discretionary
 2020-08-19,63.56,63.955,63.22,63.48,1060440.0,TSN,stock,Consumer Staples
 2020-08-20,63.14,63.55,62.72,62.9,1730048.0,TSN,stock,Consumer Staples
 2020-08-21,62.9,63.3,62.61,62.92,1646960.0,TSN,stock,Consumer Staples
@@ -347413,6 +347451,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,59.94,60.33,58.66,59.87,3773495.641716,TSN,stock,Consumer Staples
 2026-12-01,62.21,62.36,61.17,61.65,4026390.31753,TSN,stock,Consumer Staples
 2026-12-10,62.22,63.3,62.12,63.29,4547362.31227,TSN,stock,Consumer Staples
+2026-12-17,62.69,63.08,61.96,62.32,3475778.315727,TSN,stock,Consumer Staples
 2020-08-19,46.9,47.055,45.761,46.401,6083450.0,TTD,stock,Communication Services
 2020-08-20,45.999,47.209,45.8,47.026,5437090.0,TTD,stock,Communication Services
 2020-08-21,46.84,47.401,46.132,46.178,5788860.0,TTD,stock,Communication Services
@@ -369636,6 +369675,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-12,191.02,192.815,188.25,190.64,1092441.454267,WDAY,stock,Information Technology
 2026-11-19,176.78,179.07,172.63,173.36,1793025.951859,WDAY,stock,Information Technology
 2026-12-14,165.795,167.84,162.1801,163.14,1510396.310646,WDAY,stock,Information Technology
+2026-12-17,160.205,162.75,155.665,162.49,3029268.254359,WDAY,stock,Information Technology
 2020-08-19,34.9,35.27,34.34,34.45,5148368.0,WDC,stock,Information Technology
 2020-08-20,33.8,34.37,33.6,34.1,4880406.0,WDC,stock,Information Technology
 2020-08-21,33.7104,33.9318,33.53,33.71,5072780.0,WDC,stock,Information Technology
@@ -371091,6 +371131,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,309.04,319.0,301.71,313.31,8095698.91869,WDC,stock,Information Technology
 2026-11-12,300.98,316.4062,295.1005,311.21,5228998.056852,WDC,stock,Information Technology
 2026-12-14,304.195,327.78,304.195,315.35,6916211.127137,WDC,stock,Information Technology
+2026-12-17,366.49,383.5499,366.27,380.03,9817792.554671,WDC,stock,Information Technology
 2024-06-06,3965.45,4307.63,3754.88,3967.39,1.423,WEETHUSD,crypto,Crypto
 2024-06-07,3967.39,3966.99,3708.88,3812.39,1.258,WEETHUSD,crypto,Crypto
 2024-06-08,3812.39,3842.16,3792.14,3810.43,0.5923,WEETHUSD,crypto,Crypto
@@ -374508,6 +374549,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-12,126.8,127.66,125.48,126.19,17222430.333999,WMT,stock,Consumer Staples
 2026-12-01,129.31,129.57,126.77,127.35,27928343.559431,WMT,stock,Consumer Staples
 2026-12-14,124.56,124.89,122.01,122.6,20190189.698711,WMT,stock,Consumer Staples
+2026-12-17,118.29,120.34,118.282,120.12,22554712.142922,WMT,stock,Consumer Staples
 2025-01-23,0.1075,0.1132,0.1075,0.1099,4854076.11,WPAYUSD,crypto,Crypto
 2025-01-24,0.1099,0.1116,0.1082,0.1088,9656260.34,WPAYUSD,crypto,Crypto
 2025-01-25,0.1088,0.115,0.1021,0.1149,10431595.41,WPAYUSD,crypto,Crypto
@@ -376442,6 +376484,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-02,256.64,263.16,256.64,259.45,1090714.837473,WSM,stock,Consumer Discretionary
 2026-11-11,261.54,264.85,261.11,262.09,745565.363896,WSM,stock,Consumer Discretionary
 2026-12-01,204.27,208.05,199.47,199.72,2052211.640445,WSM,stock,Consumer Discretionary
+2026-12-17,182.62,184.0,179.18,180.3,1381789.451478,WSM,stock,Consumer Discretionary
 2020-08-19,82.62,83.7929,80.96,81.26,2549163.0,WYNN,stock,Consumer Discretionary
 2020-08-20,80.0,81.09,79.02,80.28,2946964.0,WYNN,stock,Consumer Discretionary
 2020-08-21,81.46,85.58,81.1,82.79,4360847.0,WYNN,stock,Consumer Discretionary
@@ -377912,6 +377955,7 @@ date,open,high,low,close,volume,symbol,asset_type,sector
 2026-11-11,86.59,87.19,84.88,85.38,2344310.265002,WYNN,stock,Consumer Discretionary
 2026-12-01,85.975,86.11,83.52,83.83,2304692.980643,WYNN,stock,Consumer Discretionary
 2026-12-10,83.57,84.4,82.5,83.46,1328169.676758,WYNN,stock,Consumer Discretionary
+2026-12-17,79.0,82.81,79.0,82.15,1279581.502751,WYNN,stock,Consumer Discretionary
 2020-04-02,0.0006585,0.0007363,0.0006527,0.0006527,1220940.23,XDCUSD,crypto,Crypto
 2020-04-03,0.0006527,0.0007242,0.0006337,0.0006931,3817547.44,XDCUSD,crypto,Crypto
 2020-04-04,0.0006931,0.0007398,0.0006228,0.0007369,1398878.38,XDCUSD,crypto,Crypto
